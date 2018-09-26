@@ -1,1 +1,1 @@
-fight for offer
+FrontNote Footer
